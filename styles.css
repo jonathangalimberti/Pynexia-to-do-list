@@ -1,0 +1,72 @@
+    *{
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container{
+        padding: 0px;
+        margin: 20px 0px 0px 0px;
+        width: 100vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header{
+        gap:15px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .filters{
+        gap: 15px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .task-input{
+        padding: 5px;
+        border-radius: 5px;
+        margin-bottom: 10px;
+    }
+
+    .add-button{
+        padding: 5px;
+        background-color: cadetblue;
+    }
+
+    .task-list{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .task-list li {
+        width: 90%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .task-body{
+        max-width: 80%;
+    }
+
+    .task-text{
+        margin-left: 5px;
+    }
+
+    .li-button{
+        background-color: transparent;
+        border: none;
+    }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class = "container">
+    <header class = "header">
+        <h1>Total tasks</h1>
+        <div id="filters" class="filters">
+            <div>
+                <input type="radio" name="filters" id="all" value="all">
+                <label for="all">All</label>
+            </div>
+            <div>
+                <input type="radio" name="filters" id="completed" value="completed">
+                <label for="completed">completed</label>
+            </div>
+            <div>
+                <input type="radio" name="filters" id="pending" value="pending">
+                <label for="pending">Pending</label>
+            </div>
+        </div>
+    </header>
+    <main class="container">
+        <form action="" id="task-form">
+            <input type="text" placeholder="Take a break" class="task-input" id="task-input">
+            <button type="submit" class="add-button" onclick="createTask()">Add task</button>
+        </form>
+        <ul class="task-list" id="task-list">
+        </ul>
+    </main>
+    <footer></footer>
+    <script src="/script.js"></script>
+</body>
+</html>
