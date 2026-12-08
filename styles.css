@@ -1,72 +1,195 @@
-    *{
-        box-sizing: border-box;
-        padding: 0;
-        margin: 0;
-        font-family: Arial, Helvetica, sans-serif;
+:root {
+  /* Background colors */
+  --bg: #eaf2fa;
+  --bg-glass: rgba(15, 20, 55, 0.35);
+  --accent: #0d9baf;
+
+  --cards: #ffffff;
+
+  /* Text colors */
+  --text-primary: #263454;
+  --text-secondary: #8995b2;
+
+  /* Glass effect */
+  --glass-border: rgba(255, 255, 255, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.glass-morphism-effect {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 20px;
+  border: 1px solid var(--glass-border);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 0 4px 2px rgba(255, 255, 255, 0.2);
+}
+
+body {
+  background-image: url("./img/bg-img.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 10px;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.principal-section {
+  padding-top: 15px;
+  height: 95vh;
+  height: 95dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.principal-section > div {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  gap: 5px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.filters {
+  padding: 5px 10px;
+  gap: 15px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.central-item {
+  padding: 10px 10px;
+  border-right: 3px solid var(--glass-border);
+  border-left: 3px solid var(--glass-border);
+}
+
+.task-form {
+  margin: 5px 0px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-input {
+  border: 2px solid var(--glass-border);
+  padding: 10px 0px 10px 10px;
+  border-radius: 10px;
+}
+
+.add-button {
+  color: var(--cards);
+  background-color: var(--accent);
+  font-size: medium;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
+
+main.container {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.task-list {
+  gap: 5px;
+  overflow-y: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.task-list li {
+    padding: 5px 10px;
+    border-radius: 10px;
+  width: 90%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-body {
+  max-width: 80%;
+}
+
+.task-text {
+  margin-left: 5px;
+}
+
+.li-button {
+  background-color: transparent;
+  border: none;
+}
+
+.footer {
+  padding: 5px;
+  width: 100%;
+  border-top: 5px solid var(--glass-border);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+@media screen and (min-width: 768px) {
+    .principal-section {
+        width: 80%;
     }
 
-    .container{
-        padding: 0px;
-        margin: 20px 0px 0px 0px;
-        width: 100vw;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-    }
-
-    .header{
-        gap:15px;
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: space-around;
+    .header{ 
+        flex-direction: row;
     }
 
     .filters{
-        gap: 15px;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
+        background: none;
+        backdrop-filter: none;
+        border-radius: 0;
+        border: none;
+        box-shadow: none;
     }
 
-    .task-input{
-        padding: 5px;
-        border-radius: 5px;
-        margin-bottom: 10px;
+    .task-form{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .task-input {
+        width: 70%;
     }
 
     .add-button{
-        padding: 5px;
-        background-color: cadetblue;
+        width: 30%;
     }
 
-    .task-list{
-        width: 100%;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .task-list li {
-        width: 90%;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
-
-    .task-body{
-        max-width: 80%;
-    }
-
-    .task-text{
-        margin-left: 5px;
-    }
-
-    .li-button{
-        background-color: transparent;
-        border: none;
-    }
+}

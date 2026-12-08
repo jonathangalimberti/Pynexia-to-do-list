@@ -1,9 +1,6 @@
 const form = document.getElementById("task-form");
 const ul = document.getElementById("task-list");
 
-function createTask() {
-  const input = document.getElementById("task-input");
-}
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
@@ -13,8 +10,28 @@ form.addEventListener("submit", (e) => {
   if (value) {
     const ul = document.getElementById("task-list");
     const li = document.createElement("li");
-    li.innerHTML = `<div class=""><span class="task-index">${ul.children.length + 1}.</span> <span class="task-text">${value}</span> </div> <div> <span class="completed-btn">✔️</span> <span class="edit-btn">✏️</span> <span class="delete-btn">🗑️</span> </div>`;
+    li.classList.add("glass-morphism-effect");
+    const div1 = document.createElement("div")
+    const div2 = document.createElement("div")
+    const span1 = document.createElement("span")
+    const span2 = document.createElement("span")
+    const span3 = document.createElement("span")
+    span3.classList.add("completed-btn")
+    span3.textContent = "✔️"
+    const span4 = document.createElement("span")
+    span4.classList.add("edit-btn")
+    span4.textContent = "✏️"
+    const span5 = document.createElement("span")
+    span5.classList.add("delete-btn")
+    span5.textContent ="🗑️"
+    span1.classList.add("task-index")
+    span1.textContent = `${ul.children.length + 1}.`
+    span2.classList.add("task-text")
+    span2.textContent= value
 
+    div1.append(span1,span2)
+    div2.append(span3,span4,span5)
+    li.append(div1,div2)
     ul.appendChild(li);
     input.value = "";
     updateLocalStorage();
@@ -26,8 +43,8 @@ function loadTasksFromLocalStorage() {
   const ul = document.getElementById("task-list");
 
   tasks.forEach((task) => {
-
     const li = document.createElement("li");
+    li.classList.add("glass-morphism-effect")
 
     if (task.completed === true) li.classList.add("completed");
     else li.classList.remove("completed");

@@ -15,6 +15,7 @@ The application will include task creation, editing, deletion, completion tracki
 - JavaScript (Vanilla JS)
 - DOM Manipulation
 - Flexbox
+- CSS Media Queries
 - Local Storage
 
 ## 🎨 Current Implementation
@@ -27,14 +28,18 @@ The initial HTML structure has been implemented, including:
 - Form for creating new tasks.
 - Task list container.
 - Task action controls for completion, editing, and deletion.
+- Footer section for task statistics.
 
 ### CSS Styling
 
-The initial visual styling has been implemented using:
+The initial visual styling and responsive layout have been implemented using:
 
 - Flexbox for layout organization and alignment.
-- Basic styling for task inputs and buttons.
-- Task list layout and element positioning.
+- Glassmorphism effects for the main container and task cards.
+- Background image and custom color variables.
+- Styling for task inputs, buttons, filters, and task items.
+- CSS Media Queries for responsive layouts.
+- Scrollable task list within the main application container.
 
 ### JavaScript Functionality
 
@@ -44,8 +49,9 @@ The initial JavaScript functionality includes:
 - Basic input validation.
 - Dynamic DOM element creation.
 - Saving tasks to Local Storage.
-- Loading previously saved tasks.
+- Loading previously saved tasks on initialization.
 - Tracking task completion status in stored data.
+- Updating stored task data after task creation.
 
 ## 🚧 Development Roadmap
 
@@ -57,12 +63,12 @@ The initial JavaScript functionality includes:
 - [x] Dynamic task rendering.
 - [x] Local Storage integration.
 - [x] Load saved tasks on initialization.
+- [x] Basic responsive layout (mobile and tablet).
 - [ ] Mark tasks as completed.
 - [ ] Edit existing tasks.
 - [ ] Delete tasks.
 - [ ] Filter tasks (All, Completed, Pending).
 - [ ] Dynamic task counter.
-- [ ] Responsive design.
 - [ ] Final UI refinements.
 
 ## 📂 Project Structure
@@ -73,6 +79,8 @@ to-do-list/
 ├── index.html
 ├── styles.css
 ├── script.js
+├── img/
+│   └── bg-img.png
 └── README.md
 ```
 
@@ -94,7 +102,9 @@ No additional dependencies or frameworks are required.
 
 **In Development**
 
-The initial HTML structure, basic CSS styling, task creation, and Local Storage integration are implemented. Current development is focused on expanding task management functionality.
+The initial HTML structure, responsive CSS layout, task creation, dynamic DOM rendering, and Local Storage integration are implemented.
+
+Current development is focused on expanding task management functionality.
 
 ---
 

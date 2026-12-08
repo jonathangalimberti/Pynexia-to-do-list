@@ -1,38 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>To do list</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body class = "container">
-    <header class = "header">
-        <h1>Total tasks</h1>
-        <div id="filters" class="filters">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="container">
+    <section class="glass-morphism-effect principal-section">
+      <div>
+        <header class="header">
+          <h1>Total tasks:</h1>
+          <div id="filters" class="filters glass-morphism-effect">
             <div>
-                <input type="radio" name="filters" id="all" value="all">
-                <label for="all">All</label>
+              <input type="radio" name="filters" id="all" value="all" />
+              <label for="all">All</label>
+            </div>
+            <div class="central-item">
+              <input
+                type="radio"
+                name="filters"
+                id="completed"
+                value="completed"
+              />
+              <label for="completed">completed</label>
             </div>
             <div>
-                <input type="radio" name="filters" id="completed" value="completed">
-                <label for="completed">completed</label>
+              <input type="radio" name="filters" id="pending" value="pending" />
+              <label for="pending">Pending</label>
             </div>
-            <div>
-                <input type="radio" name="filters" id="pending" value="pending">
-                <label for="pending">Pending</label>
-            </div>
-        </div>
-    </header>
-    <main class="container">
-        <form action="" id="task-form">
-            <input type="text" placeholder="Take a break" class="task-input" id="task-input">
-            <button type="submit" class="add-button" onclick="createTask()">Add task</button>
-        </form>
-        <ul class="task-list" id="task-list">
-        </ul>
-    </main>
-    <footer></footer>
+          </div>
+        </header>
+        <main class="container">
+          <form action="" id="task-form" class="task-form">
+            <input
+              type="text"
+              placeholder="Add a new task..."
+              class="task-input"
+              id="task-input"
+            />
+            <button type="submit" class="add-button" >
+              + Add task
+            </button>
+          </form>
+          <ul class="task-list" id="task-list"></ul>
+        </main>
+      </div>
+
+      <footer class="footer">
+        <div>total</div>
+        <div class="central-item">completed</div>
+        <div>pending</div>
+      </footer>
+    </section>
+
     <script src="/script.js"></script>
-</body>
+  </body>
 </html>
