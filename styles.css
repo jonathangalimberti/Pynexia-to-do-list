@@ -154,6 +154,7 @@ main.container {
 }
 
 .footer {
+  font-size: small;
   padding: 5px;
   width: 100%;
   border-top: 5px solid var(--glass-border);
@@ -161,6 +162,11 @@ main.container {
   flex-direction: row;
   align-items: center;
   justify-content: space-evenly;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: var(--text-secondary);
 }
 
 @media screen and (min-width: 768px) {

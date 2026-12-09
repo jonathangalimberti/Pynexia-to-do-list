@@ -64,12 +64,12 @@ The initial JavaScript functionality includes:
 - [x] Local Storage integration.
 - [x] Load saved tasks on initialization.
 - [x] Basic responsive layout (mobile and tablet).
-- [ ] Mark tasks as completed.
-- [ ] Edit existing tasks.
-- [ ] Delete tasks.
-- [ ] Filter tasks (All, Completed, Pending).
-- [ ] Dynamic task counter.
-- [ ] Final UI refinements.
+- [x] Mark tasks as completed.
+- [x] Edit existing tasks.
+- [x] Delete tasks.
+- [x] Filter tasks (All, Completed, Pending).
+- [x] Dynamic task counter.
+- [x] Final UI refinements.
 
 ## 📂 Project Structure
 
